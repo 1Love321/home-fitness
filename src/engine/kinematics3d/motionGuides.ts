@@ -23,6 +23,7 @@ const MOTION_GUIDE_JOINTS: Record<AnimationId, readonly MotionGuideJoint[]> = {
   'bent-row': ['leftHand', 'rightHand'],
   'bicep-curl': ['leftHand', 'rightHand'],
   'lateral-raise': ['leftHand', 'rightHand'],
+  'db-shrug': ['leftHand', 'rightHand'],
   'front-raise': ['leftHand', 'rightHand'],
   'tricep-extension': ['midHand'],
   squat: ['pelvis'],

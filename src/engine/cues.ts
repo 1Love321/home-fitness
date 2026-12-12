@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'db-shrug': {
+    cues: [
+      'Arms Straight at Sides',
+      'Shrug Shoulders Straight Up',
+      'Hold Upper Trap Squeeze',
+      'Lower Slowly & Relax',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

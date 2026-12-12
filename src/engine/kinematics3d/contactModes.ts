@@ -28,6 +28,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
   'bent-row': 'feet-planted',
   'bicep-curl': 'feet-planted',
   'lateral-raise': 'feet-planted',
+  'db-shrug': 'feet-planted',
   'front-raise': 'feet-planted',
   'tricep-extension': 'feet-planted',
   squat: 'feet-planted',
