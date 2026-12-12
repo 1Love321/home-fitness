@@ -56,6 +56,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
 
   // Quadruped (hands + knees/shins on mat)
   'bird-dog': 'hands-and-knees',
+  'knee-pushup': 'hands-and-knees',
   'cat-cow': 'hands-and-knees',
   'band-kickback': 'hands-and-knees',
   'childs-pose': 'hands-and-knees',

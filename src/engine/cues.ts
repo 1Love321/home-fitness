@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'knee-pushup': {
+    cues: [
+      'Stack Straight Line Head to Knees',
+      'Lower Chest With 45° Elbows',
+      'Brace Core & Glutes Tight',
+      'Press Smoothly to Lockout',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
