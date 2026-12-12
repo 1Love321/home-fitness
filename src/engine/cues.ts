@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'single-leg-rdl': {
+    cues: [
+      'Hinge Hips & Extend Back Leg',
+      'Keep Hips Square to Floor',
+      'Stretch Standing Hamstring',
+      'Drive Glute Tall & Switch Halfway',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

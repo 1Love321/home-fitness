@@ -21,13 +21,13 @@ A structured, machine-readable master database of **Freeletics-style single exer
 
 | Category                                 | Implemented | Not Implemented |   Total |
 | ---------------------------------------- | ----------: | --------------: | ------: |
-| **Dumbbells**                            |          14 |              22 |      36 |
+| **Dumbbells**                            |          15 |              21 |      36 |
 | **Bodyweight & Floor / Mat**             |          10 |              33 |      43 |
 | **Elastic / Resistance Bands**           |           5 |              13 |      18 |
 | **Wall**                                 |           3 |               5 |       8 |
 | **Foam Roller**                          |           5 |               5 |      10 |
 | **Pilates & Mobility (Built-In Extras)** |          14 |               0 |      14 |
-| **Total**                                |      **51** |          **78** | **129** |
+| **Total**                                |      **52** |          **77** | **129** |
 
 ---
 
@@ -67,7 +67,7 @@ A structured, machine-readable master database of **Freeletics-style single exer
 | `not-implemented` | Dumbbell Forward Lunges             | `—`                   | `lower`        | Quads • Glutes • Deceleration       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: forward-lunge`   |
 | `not-implemented` | Dumbbell Side Lunges                | `—`                   | `lower`        | Adductors • Glutes • Quads          | `dumbbells`        | `strength`          | `15, 20`     | `new: side-lunge`      |
 | `not-implemented` | Dumbbell Split Squats               | `—`                   | `lower`        | Quads • Glutes • Hip Stability      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: split-squat`     |
-| `not-implemented` | Single-Leg Dumbbell RDL             | `—`                   | `lower`        | Hamstrings • Glutes • Balance       | `dumbbells`        | `strength`          | `15, 20`     | `new: single-leg-rdl`  |
+| `implemented`     | Single-Leg Dumbbell RDL             | `ex-single-leg-rdl`   | `lower`        | Hamstrings • Glutes • Balance       | `dumbbells`        | `strength`          | `15, 20`     | `single-leg-rdl`       |
 | `not-implemented` | Dumbbell Calf Raises                | `—`                   | `lower`        | Calves • Ankle Stability            | `dumbbells`        | `strength`          | `15, 20`     | `new: calf-raise`      |
 | `not-implemented` | Dumbbell Thrusters                  | `—`                   | `lower, upper` | Quads • Glutes • Shoulders          | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-thruster`     |
 | `not-implemented` | Dumbbell Woodchoppers               | `—`                   | `abs, upper`   | Obliques • Rotational Core          | `dumbbells`        | `strength`          | `15, 20`     | `new: woodchopper`     |
