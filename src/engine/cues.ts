@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'forward-lunge': {
+    cues: [
+      'Step Forward With Control',
+      'Lower Both Knees to 90°',
+      'Keep Chest Tall & Core Braced',
+      'Drive Back Through Front Heel',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
