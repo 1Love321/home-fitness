@@ -22,12 +22,12 @@ A structured, machine-readable master database of **Freeletics-style single exer
 | Category                                 | Implemented | Not Implemented |   Total |
 | ---------------------------------------- | ----------: | --------------: | ------: |
 | **Dumbbells**                            |          14 |              22 |      36 |
-| **Bodyweight & Floor / Mat**             |          10 |              33 |      43 |
+| **Bodyweight & Floor / Mat**             |          11 |              32 |      43 |
 | **Elastic / Resistance Bands**           |           5 |              13 |      18 |
 | **Wall**                                 |           3 |               5 |       8 |
 | **Foam Roller**                          |           5 |               5 |      10 |
 | **Pilates & Mobility (Built-In Extras)** |          14 |               0 |      14 |
-| **Total**                                |      **51** |          **78** | **129** |
+| **Total**                                |      **52** |          **77** | **129** |
 
 ---
 
@@ -89,7 +89,7 @@ A structured, machine-readable master database of **Freeletics-style single exer
 | `implemented`     | Controlled Bird-Dogs            | `ex-bird-dog`         | `abs, upper`        | Deep Core • Lower Back • Glutes      | `floor`            | `strength, pilates, mobility` | `10, 15, 20` | `bird-dog`               |
 | `implemented`     | Core Dead Bugs                  | `ex-dead-bug`         | `abs`               | Deep Core • Anti-Extension           | `floor`            | `strength, pilates`           | `10, 15, 20` | `dead-bug`               |
 | `not-implemented` | Knee Pushups                    | `—`                   | `upper`             | Chest • Triceps (Scaled)             | `floor`            | `strength`                    | `10, 15, 20` | `new: knee-pushup`       |
-| `not-implemented` | Diamond Pushups                 | `—`                   | `upper`             | Triceps • Inner Chest                | `floor`            | `strength`                    | `10, 15, 20` | `new: diamond-pushup`    |
+| `implemented`     | Diamond Pushups                 | `ex-diamond-pushup`   | `upper`             | Triceps • Inner Chest                | `floor`            | `strength`                    | `10, 15, 20` | `diamond-pushup`         |
 | `not-implemented` | Wide Pushups                    | `—`                   | `upper`             | Outer Chest • Front Delts            | `floor`            | `strength`                    | `10, 15, 20` | `new: wide-pushup`       |
 | `not-implemented` | Pike Pushups                    | `—`                   | `upper`             | Shoulders • Triceps                  | `floor`            | `strength`                    | `10, 15, 20` | `new: pike-pushup`       |
 | `not-implemented` | Archer Pushups                  | `—`                   | `upper`             | Unilateral Chest • Shoulders         | `floor`            | `strength`                    | `15, 20`     | `new: archer-pushup`     |

@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'diamond-pushup': {
+    cues: [
+      'Form Diamond Under Sternum',
+      'Tuck Elbows Close to Ribs',
+      'Lower Chest to Hands Slowly',
+      'Lock Out Triceps Strong',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
