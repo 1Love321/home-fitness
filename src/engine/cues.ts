@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'sumo-squat': {
+    cues: [
+      'Set Wide Stance & Turn Toes Out',
+      'Lower Hips Straight Down',
+      'Press Knees Out Over Toes',
+      'Squeeze Glutes & Inner Thighs',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
