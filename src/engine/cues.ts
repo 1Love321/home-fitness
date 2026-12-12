@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'split-squat': {
+    cues: [
+      'Drop Hips Straight Down',
+      'Hover Back Knee Over Mat',
+      'Drive Through Front Heel',
+      'Stay Tall & Switch Halfway',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
