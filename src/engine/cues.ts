@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'wide-pushup': {
+    cues: [
+      'Plant Hands Wide Outside Shoulders',
+      'Lower Chest Smoothly to Mat',
+      'Keep Core & Glutes Locked',
+      'Squeeze Outer Chest to Top',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
