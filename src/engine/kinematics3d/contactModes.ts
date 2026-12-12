@@ -27,6 +27,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
   'overhead-press': 'feet-planted',
   'bent-row': 'feet-planted',
   'bicep-curl': 'feet-planted',
+  'hammer-curl': 'feet-planted',
   'lateral-raise': 'feet-planted',
   'front-raise': 'feet-planted',
   'tricep-extension': 'feet-planted',

@@ -191,6 +191,7 @@ export const ANIMATION_MUSCLE_HIGHLIGHTS: Record<AnimationId, AnimationMuscleSpe
   'table-twist': { primary: ['glutes', 'shoulders'], secondary: ['chestBack', 'core'] },
   'glute-stretch': { primary: ['glutes'], secondary: ['thighs', 'core'] },
   'leg-swings': { primary: ['thighs', 'glutes'], secondary: ['calves', 'core'] },
+  'hammer-curl': { primary: ['upperArms', 'forearms'], secondary: [] },
 };
 
 const KEYWORD_MATCHERS: readonly { pattern: RegExp; region: BodyRegion }[] = [
@@ -199,7 +200,7 @@ const KEYWORD_MATCHERS: readonly { pattern: RegExp; region: BodyRegion }[] = [
     region: 'core',
   },
   { pattern: /\b(shoulders?|deltoids?|delts?|traps?|rotator)\b/i, region: 'shoulders' },
-  { pattern: /\b(biceps?|triceps?|upper\s*arms?|arms?)\b/i, region: 'upperArms' },
+  { pattern: /\b(biceps?|triceps?|brachialis|upper\s*arms?|arms?)\b/i, region: 'upperArms' },
   { pattern: /\b(forearms?|wrists?|grip)\b/i, region: 'forearms' },
   {
     pattern: /\b(chest|pectorals?|pecs?|lats?|upper\s*back|mid[- ]?back|rhomboids?|thoracic)\b/i,

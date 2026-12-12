@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'hammer-curl': {
+    cues: [
+      'Thumbs Up, Elbows Pinned',
+      'Curl Smoothly to Shoulders',
+      'Squeeze Brachialis & Forearms',
+      'Lower Under Full Control',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

@@ -527,32 +527,47 @@ describe('Real Three.js Skinned Trainer Rig Audit (trainer-male.glb × 45 animat
           }
         }
         // Universal prop-vs-body penetration audit: a single 2-hand dumbbell sits at the midpoint
-        // between leftHand and rightHand and must never be buried inside the pelvis or torso.
-        if (
-          pose.prop.kind === 'dumbbells' &&
-          pose.prop.count === 1 &&
-          skel.leftHand &&
-          skel.rightHand
-        ) {
+        // between leftHand and rightHand and must never be buried inside the pelvis or torso,
+        // and held dumbbells must never clip into the head/face.
+        if (pose.prop.kind === 'dumbbells' && skel.leftHand && skel.rightHand) {
           const dbMid = new Vector3();
           const bodyPt = new Vector3();
           skel.leftHand.getWorldPosition(tmp);
           skel.rightHand.getWorldPosition(dbMid);
-          dbMid.add(tmp).multiplyScalar(0.5);
-          const torsoChecks: Array<[string, Bone | null, number]> = [
-            ['hips', skel.hips, 0.115],
-            ['spine1', skel.spine1, 0.11],
-            ['spine2', skel.spine2, 0.115],
-          ];
-          for (const [bName, b, minDist] of torsoChecks) {
-            if (!b) continue;
-            b.getWorldPosition(bodyPt);
-            const dist = dbMid.distanceTo(bodyPt);
-            if (dist < minDist) {
+          if (skel.head) {
+            skel.head.getWorldPosition(bodyPt);
+            const dLH = tmp.distanceTo(bodyPt);
+            const dRH = dbMid.distanceTo(bodyPt);
+            if (dLH < 0.13) {
               record(
-                `${tag}: single dumbbell penetrates ${bName} (dist=${dist.toFixed(3)}m < ${minDist.toFixed(3)}m)`,
-                minDist - dist,
+                `${tag}: left dumbbell clips into head (dist=${dLH.toFixed(3)}m < 0.130m)`,
+                0.13 - dLH,
               );
+            }
+            if (dRH < 0.13) {
+              record(
+                `${tag}: right dumbbell clips into head (dist=${dRH.toFixed(3)}m < 0.130m)`,
+                0.13 - dRH,
+              );
+            }
+          }
+          if (pose.prop.count === 1) {
+            dbMid.add(tmp).multiplyScalar(0.5);
+            const torsoChecks: Array<[string, Bone | null, number]> = [
+              ['hips', skel.hips, 0.115],
+              ['spine1', skel.spine1, 0.11],
+              ['spine2', skel.spine2, 0.115],
+            ];
+            for (const [bName, b, minDist] of torsoChecks) {
+              if (!b) continue;
+              b.getWorldPosition(bodyPt);
+              const dist = dbMid.distanceTo(bodyPt);
+              if (dist < minDist) {
+                record(
+                  `${tag}: single dumbbell penetrates ${bName} (dist=${dist.toFixed(3)}m < ${minDist.toFixed(3)}m)`,
+                  minDist - dist,
+                );
+              }
             }
           }
         }

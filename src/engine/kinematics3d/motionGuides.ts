@@ -22,6 +22,7 @@ const MOTION_GUIDE_JOINTS: Record<AnimationId, readonly MotionGuideJoint[]> = {
   'overhead-press': ['leftHand', 'rightHand'],
   'bent-row': ['leftHand', 'rightHand'],
   'bicep-curl': ['leftHand', 'rightHand'],
+  'hammer-curl': ['leftHand', 'rightHand'],
   'lateral-raise': ['leftHand', 'rightHand'],
   'front-raise': ['leftHand', 'rightHand'],
   'tricep-extension': ['midHand'],
