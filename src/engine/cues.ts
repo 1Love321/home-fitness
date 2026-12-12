@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'skull-crusher': {
+    cues: [
+      'Lower Dumbbells Beside Temples',
+      'Keep Upper Arms Vertical',
+      'Extend Straight Up',
+      'Squeeze Triceps at Lockout',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
