@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'rear-delt-fly': {
+    cues: [
+      'Hinge Flat From Hips',
+      'Sweep Arms Wide to Shoulders',
+      'Squeeze Rear Delts & Upper Back',
+      'Lower Slowly Without Swinging',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

@@ -21,6 +21,7 @@ export type MotionGuideJoint =
 const MOTION_GUIDE_JOINTS: Record<AnimationId, readonly MotionGuideJoint[]> = {
   'overhead-press': ['leftHand', 'rightHand'],
   'bent-row': ['leftHand', 'rightHand'],
+  'rear-delt-fly': ['leftHand', 'rightHand'],
   'bicep-curl': ['leftHand', 'rightHand'],
   'lateral-raise': ['leftHand', 'rightHand'],
   'front-raise': ['leftHand', 'rightHand'],
