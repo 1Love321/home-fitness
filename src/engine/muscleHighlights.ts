@@ -191,6 +191,7 @@ export const ANIMATION_MUSCLE_HIGHLIGHTS: Record<AnimationId, AnimationMuscleSpe
   'table-twist': { primary: ['glutes', 'shoulders'], secondary: ['chestBack', 'core'] },
   'glute-stretch': { primary: ['glutes'], secondary: ['thighs', 'core'] },
   'leg-swings': { primary: ['thighs', 'glutes'], secondary: ['calves', 'core'] },
+  'calf-raise': { primary: ['calves'], secondary: ['thighs', 'core'] },
 };
 
 const KEYWORD_MATCHERS: readonly { pattern: RegExp; region: BodyRegion }[] = [
