@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'single-arm-row': {
+    cues: [
+      'Brace Core in Split Stance',
+      'Row Elbow Toward Hip',
+      'Squeeze Lat & Mid-Back',
+      'Lower Slowly & Switch Halfway',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

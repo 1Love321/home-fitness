@@ -26,6 +26,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
   // Standing & Wall (feet planted on floor)
   'overhead-press': 'feet-planted',
   'bent-row': 'feet-planted',
+  'single-arm-row': 'feet-planted',
   'bicep-curl': 'feet-planted',
   'lateral-raise': 'feet-planted',
   'front-raise': 'feet-planted',

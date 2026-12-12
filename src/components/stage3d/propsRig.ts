@@ -399,15 +399,33 @@ export function createPropsRig(
           pose.rightArm.dumbbellAxis.z,
         );
         rightDumbbell.group.quaternion.setFromUnitVectors(UP_AXIS, tmpDir.normalize());
-      } else if (isSingleDb) {
-        singleDumbbell.group.position.addVectors(vLHd, vRHd).multiplyScalar(0.5);
-        tmpDir.subVectors(vLHd, vRHd);
-        if (tmpDir.lengthSq() < 1e-4) {
-          tmpDir.set(1, 0, 0);
+      } else if (isSingleDb && pose.prop.kind === 'dumbbells') {
+        if (pose.prop.hand === 'left') {
+          singleDumbbell.group.position.copy(vLHd);
+          tmpDir.set(
+            pose.leftArm.dumbbellAxis.x,
+            pose.leftArm.dumbbellAxis.y,
+            pose.leftArm.dumbbellAxis.z,
+          );
+          singleDumbbell.group.quaternion.setFromUnitVectors(UP_AXIS, tmpDir.normalize());
+        } else if (pose.prop.hand === 'right') {
+          singleDumbbell.group.position.copy(vRHd);
+          tmpDir.set(
+            pose.rightArm.dumbbellAxis.x,
+            pose.rightArm.dumbbellAxis.y,
+            pose.rightArm.dumbbellAxis.z,
+          );
+          singleDumbbell.group.quaternion.setFromUnitVectors(UP_AXIS, tmpDir.normalize());
         } else {
-          tmpDir.normalize();
+          singleDumbbell.group.position.addVectors(vLHd, vRHd).multiplyScalar(0.5);
+          tmpDir.subVectors(vLHd, vRHd);
+          if (tmpDir.lengthSq() < 1e-4) {
+            tmpDir.set(1, 0, 0);
+          } else {
+            tmpDir.normalize();
+          }
+          singleDumbbell.group.quaternion.setFromUnitVectors(UP_AXIS, tmpDir);
         }
-        singleDumbbell.group.quaternion.setFromUnitVectors(UP_AXIS, tmpDir);
       }
 
       bandRig.applyBand(pose.prop, vectors);

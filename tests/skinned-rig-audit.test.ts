@@ -536,9 +536,15 @@ describe('Real Three.js Skinned Trainer Rig Audit (trainer-male.glb × 45 animat
         ) {
           const dbMid = new Vector3();
           const bodyPt = new Vector3();
-          skel.leftHand.getWorldPosition(tmp);
-          skel.rightHand.getWorldPosition(dbMid);
-          dbMid.add(tmp).multiplyScalar(0.5);
+          if (pose.prop.hand === 'left') {
+            skel.leftHand.getWorldPosition(dbMid);
+          } else if (pose.prop.hand === 'right') {
+            skel.rightHand.getWorldPosition(dbMid);
+          } else {
+            skel.leftHand.getWorldPosition(tmp);
+            skel.rightHand.getWorldPosition(dbMid);
+            dbMid.add(tmp).multiplyScalar(0.5);
+          }
           const torsoChecks: Array<[string, Bone | null, number]> = [
             ['hips', skel.hips, 0.115],
             ['spine1', skel.spine1, 0.11],
