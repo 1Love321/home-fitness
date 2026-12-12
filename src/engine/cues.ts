@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'goblet-squat': {
+    cues: [
+      'Hold Dumbbell Tall at Chest',
+      'Sit Hips Deep Between Knees',
+      'Keep Chest Upright & Braced',
+      'Drive Through Heels to Stand',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
