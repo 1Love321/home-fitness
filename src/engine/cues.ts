@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'floor-fly': {
+    cues: [
+      'Open Wide With Soft Elbows',
+      'Kiss Upper Arms to Mat',
+      'Hug Dumbbells Over Chest',
+      'Squeeze Pecs at Top',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

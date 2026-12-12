@@ -29,6 +29,7 @@ const MOTION_GUIDE_JOINTS: Record<AnimationId, readonly MotionGuideJoint[]> = {
   rdl: ['leftHand', 'rightHand'],
   'reverse-lunge': ['pelvis', 'leftAnkle'],
   'floor-press': ['leftHand', 'rightHand'],
+  'floor-fly': ['leftHand', 'rightHand'],
   'glute-bridge': ['pelvis'],
   crunch: ['chest'],
   'leg-raise': ['leftAnkle', 'rightAnkle'],
