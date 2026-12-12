@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'renegade-row': {
+    cues: [
+      'Lock Hips in High Plank',
+      'Row Dumbbell to Hip',
+      'Plant Smoothly & Brace Core',
+      'Alternate Sides Without Sway',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

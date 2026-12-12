@@ -53,6 +53,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
   // Prone high-plank & push-ups (hands + toes anchored on floor)
   'push-up': 'hands-and-toes',
   'plank-tap': 'hands-and-toes',
+  'renegade-row': 'hands-and-toes',
 
   // Quadruped (hands + knees/shins on mat)
   'bird-dog': 'hands-and-knees',
