@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'db-push-press': {
+    cues: [
+      'Rack Dumbbells at Shoulders',
+      'Quarter-Squat Dip Vertically',
+      'Drive Legs & Press Overhead',
+      'Lower Smoothly to Shoulders',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
