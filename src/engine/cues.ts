@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'side-lunge': {
+    cues: [
+      'Shift Hips Back & Sideways',
+      'Keep Trailing Leg Straight',
+      'Frame Working Thigh Tall',
+      'Drive Back Strong to Center',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
