@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'db-front-squat': {
+    cues: [
+      'Rack Dumbbells High on Shoulders',
+      'Keep Elbows Lifted & Chest Tall',
+      'Squat Deep With Control',
+      'Drive Through Heels to Stand',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

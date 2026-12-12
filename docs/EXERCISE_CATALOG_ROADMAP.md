@@ -21,13 +21,13 @@ A structured, machine-readable master database of **Freeletics-style single exer
 
 | Category                                 | Implemented | Not Implemented |   Total |
 | ---------------------------------------- | ----------: | --------------: | ------: |
-| **Dumbbells**                            |          14 |              22 |      36 |
+| **Dumbbells**                            |          15 |              21 |      36 |
 | **Bodyweight & Floor / Mat**             |          10 |              33 |      43 |
 | **Elastic / Resistance Bands**           |           5 |              13 |      18 |
 | **Wall**                                 |           3 |               5 |       8 |
 | **Foam Roller**                          |           5 |               5 |      10 |
 | **Pilates & Mobility (Built-In Extras)** |          14 |               0 |      14 |
-| **Total**                                |      **51** |          **78** | **129** |
+| **Total**                                |      **52** |          **77** | **129** |
 
 ---
 
@@ -63,7 +63,7 @@ A structured, machine-readable master database of **Freeletics-style single exer
 | `not-implemented` | Dumbbell Renegade Rows              | `—`                   | `upper, abs`   | Back • Core Anti-Rotation           | `dumbbells, floor` | `strength`          | `15, 20`     | `new: renegade-row`    |
 | `not-implemented` | Dumbbell Goblet Squats              | `—`                   | `lower`        | Quads • Glutes • Upright Core       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: goblet-squat`    |
 | `not-implemented` | Dumbbell Sumo Squats                | `—`                   | `lower`        | Inner Thighs • Glutes • Quads       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: sumo-squat`      |
-| `not-implemented` | Dumbbell Front Squats               | `—`                   | `lower`        | Quads • Core • Upper Back           | `dumbbells`        | `strength`          | `15, 20`     | `new: db-front-squat`  |
+| `implemented`     | Dumbbell Front Squats               | `ex-db-front-squat`   | `lower`        | Quads • Core • Upper Back           | `dumbbells`        | `strength`          | `15, 20`     | `db-front-squat`       |
 | `not-implemented` | Dumbbell Forward Lunges             | `—`                   | `lower`        | Quads • Glutes • Deceleration       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: forward-lunge`   |
 | `not-implemented` | Dumbbell Side Lunges                | `—`                   | `lower`        | Adductors • Glutes • Quads          | `dumbbells`        | `strength`          | `15, 20`     | `new: side-lunge`      |
 | `not-implemented` | Dumbbell Split Squats               | `—`                   | `lower`        | Quads • Glutes • Hip Stability      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: split-squat`     |
