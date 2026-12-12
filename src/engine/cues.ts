@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'tricep-kickback': {
+    cues: [
+      'Hinge Flat & Pin Elbows High',
+      'Extend Forearms Straight Back',
+      'Squeeze Triceps at Lockout',
+      'Lower Slowly to 90 Degrees',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

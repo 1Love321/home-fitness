@@ -21,56 +21,56 @@ A structured, machine-readable master database of **Freeletics-style single exer
 
 | Category                                 | Implemented | Not Implemented |   Total |
 | ---------------------------------------- | ----------: | --------------: | ------: |
-| **Dumbbells**                            |          14 |              22 |      36 |
+| **Dumbbells**                            |          15 |              21 |      36 |
 | **Bodyweight & Floor / Mat**             |          10 |              33 |      43 |
 | **Elastic / Resistance Bands**           |           5 |              13 |      18 |
 | **Wall**                                 |           3 |               5 |       8 |
 | **Foam Roller**                          |           5 |               5 |      10 |
 | **Pilates & Mobility (Built-In Extras)** |          14 |               0 |      14 |
-| **Total**                                |      **51** |          **78** | **129** |
+| **Total**                                |      **52** |          **77** | **129** |
 
 ---
 
 ## 1. Dumbbells (`dumbbells`, optional `floor`)
 
-| Status            | Exercise Name                       | App ID                | Muscle Groups  | Primary Focus                       | Required Equipment | Styles              | Durations    | Animation ID           |
-| ----------------- | ----------------------------------- | --------------------- | -------------- | ----------------------------------- | ------------------ | ------------------- | ------------ | ---------------------- |
-| `implemented`     | Dumbbell Overhead Shoulder Press    | `ex-overhead-press`   | `upper`        | Shoulders • Triceps                 | `dumbbells`        | `strength`          | `10, 15, 20` | `overhead-press`       |
-| `implemented`     | Bent-Over Dumbbell Rows             | `ex-bent-row`         | `upper`        | Upper & Mid-Back • Rear Delts       | `dumbbells`        | `strength`          | `10, 15, 20` | `bent-row`             |
-| `implemented`     | Dumbbell Floor Chest Press          | `ex-floor-press`      | `upper`        | Chest • Triceps                     | `dumbbells, floor` | `strength`          | `10, 15, 20` | `floor-press`          |
-| `implemented`     | Standing Bicep Curls                | `ex-bicep-curl`       | `upper`        | Biceps • Forearms                   | `dumbbells`        | `strength`          | `10, 15, 20` | `bicep-curl`           |
-| `implemented`     | Dumbbell Lateral Raises             | `ex-lateral-raise`    | `upper`        | Side Deltoids • Upper Traps         | `dumbbells`        | `strength`          | `10, 15, 20` | `lateral-raise`        |
-| `implemented`     | Alternating Front Raises            | `ex-front-raise`      | `upper`        | Front Deltoids • Upper Chest        | `dumbbells`        | `strength`          | `15, 20`     | `front-raise`          |
-| `implemented`     | Overhead Tricep Extensions          | `ex-tricep-extension` | `upper`        | Triceps • Core Stabilization        | `dumbbells`        | `strength`          | `10, 15, 20` | `tricep-extension`     |
-| `implemented`     | Dumbbell Squats                     | `ex-squat`            | `lower`        | Quadriceps • Glutes • Core          | `dumbbells`        | `strength`          | `10, 15, 20` | `squat`                |
-| `implemented`     | Slow-Tempo Dumbbell Squats          | `ex-tempo-squat`      | `lower`        | Quads • Glutes • Time-Under-Tension | `dumbbells`        | `strength`          | `15, 20`     | `squat`                |
-| `implemented`     | Romanian Deadlifts (RDL)            | `ex-rdl`              | `lower`        | Hamstrings • Glutes • Lower Back    | `dumbbells`        | `strength`          | `10, 15, 20` | `rdl`                  |
-| `implemented`     | Dumbbell Reverse Lunges             | `ex-reverse-lunge`    | `lower`        | Quads • Glutes • Balance            | `dumbbells`        | `strength`          | `10, 15, 20` | `reverse-lunge`        |
-| `implemented`     | Dumbbell Glute Bridges              | `ex-glute-bridge`     | `lower, abs`   | Glutes • Hamstrings • Core          | `dumbbells, floor` | `strength, pilates` | `10, 15, 20` | `glute-bridge`         |
-| `implemented`     | Dumbbell Russian Twists             | `ex-russian-twist`    | `abs`          | Obliques • Core Rotation            | `dumbbells, floor` | `strength`          | `10, 15, 20` | `russian-twist`        |
-| `implemented`     | Weighted Dumbbell Crunches          | `ex-weighted-crunch`  | `abs`          | Upper Abs • Core Bracing            | `dumbbells, floor` | `strength`          | `15, 20`     | `crunch`               |
-| `not-implemented` | Dumbbell Hammer Curls               | `—`                   | `upper`        | Brachialis • Biceps • Forearms      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: hammer-curl`     |
-| `not-implemented` | Dumbbell Arnold Press               | `—`                   | `upper`        | Shoulders • Front/Side Delts        | `dumbbells`        | `strength`          | `15, 20`     | `new: arnold-press`    |
-| `not-implemented` | Dumbbell Push Press                 | `—`                   | `upper, lower` | Shoulders • Triceps • Leg Drive     | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-push-press`   |
-| `not-implemented` | Dumbbell Floor Chest Fly            | `—`                   | `upper`        | Chest • Anterior Delts              | `dumbbells, floor` | `strength`          | `15, 20`     | `new: floor-fly`       |
-| `not-implemented` | Dumbbell Floor Pullover             | `—`                   | `upper`        | Lats • Chest • Serratus             | `dumbbells, floor` | `strength`          | `15, 20`     | `new: db-pullover`     |
-| `not-implemented` | Dumbbell Rear Delt Fly (Bent-Over)  | `—`                   | `upper`        | Rear Delts • Upper Back             | `dumbbells`        | `strength`          | `10, 15, 20` | `new: rear-delt-fly`   |
-| `not-implemented` | Dumbbell Upright Rows               | `—`                   | `upper`        | Side Delts • Upper Traps            | `dumbbells`        | `strength`          | `10, 15, 20` | `new: upright-row`     |
-| `not-implemented` | Dumbbell Shrugs                     | `—`                   | `upper`        | Upper Traps • Neck Support          | `dumbbells`        | `strength`          | `15, 20`     | `new: db-shrug`        |
-| `not-implemented` | Dumbbell Tricep Kickbacks           | `—`                   | `upper`        | Triceps • Rear Delts                | `dumbbells`        | `strength`          | `10, 15, 20` | `new: tricep-kickback` |
-| `not-implemented` | Dumbbell Floor Skull Crushers       | `—`                   | `upper`        | Triceps (Long Head)                 | `dumbbells, floor` | `strength`          | `15, 20`     | `new: skull-crusher`   |
-| `not-implemented` | Single-Arm Dumbbell Row (Staggered) | `—`                   | `upper`        | Lats • Mid-Back • Core              | `dumbbells`        | `strength`          | `10, 15, 20` | `new: single-arm-row`  |
-| `not-implemented` | Dumbbell Renegade Rows              | `—`                   | `upper, abs`   | Back • Core Anti-Rotation           | `dumbbells, floor` | `strength`          | `15, 20`     | `new: renegade-row`    |
-| `not-implemented` | Dumbbell Goblet Squats              | `—`                   | `lower`        | Quads • Glutes • Upright Core       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: goblet-squat`    |
-| `not-implemented` | Dumbbell Sumo Squats                | `—`                   | `lower`        | Inner Thighs • Glutes • Quads       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: sumo-squat`      |
-| `not-implemented` | Dumbbell Front Squats               | `—`                   | `lower`        | Quads • Core • Upper Back           | `dumbbells`        | `strength`          | `15, 20`     | `new: db-front-squat`  |
-| `not-implemented` | Dumbbell Forward Lunges             | `—`                   | `lower`        | Quads • Glutes • Deceleration       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: forward-lunge`   |
-| `not-implemented` | Dumbbell Side Lunges                | `—`                   | `lower`        | Adductors • Glutes • Quads          | `dumbbells`        | `strength`          | `15, 20`     | `new: side-lunge`      |
-| `not-implemented` | Dumbbell Split Squats               | `—`                   | `lower`        | Quads • Glutes • Hip Stability      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: split-squat`     |
-| `not-implemented` | Single-Leg Dumbbell RDL             | `—`                   | `lower`        | Hamstrings • Glutes • Balance       | `dumbbells`        | `strength`          | `15, 20`     | `new: single-leg-rdl`  |
-| `not-implemented` | Dumbbell Calf Raises                | `—`                   | `lower`        | Calves • Ankle Stability            | `dumbbells`        | `strength`          | `15, 20`     | `new: calf-raise`      |
-| `not-implemented` | Dumbbell Thrusters                  | `—`                   | `lower, upper` | Quads • Glutes • Shoulders          | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-thruster`     |
-| `not-implemented` | Dumbbell Woodchoppers               | `—`                   | `abs, upper`   | Obliques • Rotational Core          | `dumbbells`        | `strength`          | `15, 20`     | `new: woodchopper`     |
+| Status            | Exercise Name                       | App ID                | Muscle Groups  | Primary Focus                       | Required Equipment | Styles              | Durations    | Animation ID          |
+| ----------------- | ----------------------------------- | --------------------- | -------------- | ----------------------------------- | ------------------ | ------------------- | ------------ | --------------------- |
+| `implemented`     | Dumbbell Overhead Shoulder Press    | `ex-overhead-press`   | `upper`        | Shoulders • Triceps                 | `dumbbells`        | `strength`          | `10, 15, 20` | `overhead-press`      |
+| `implemented`     | Bent-Over Dumbbell Rows             | `ex-bent-row`         | `upper`        | Upper & Mid-Back • Rear Delts       | `dumbbells`        | `strength`          | `10, 15, 20` | `bent-row`            |
+| `implemented`     | Dumbbell Floor Chest Press          | `ex-floor-press`      | `upper`        | Chest • Triceps                     | `dumbbells, floor` | `strength`          | `10, 15, 20` | `floor-press`         |
+| `implemented`     | Standing Bicep Curls                | `ex-bicep-curl`       | `upper`        | Biceps • Forearms                   | `dumbbells`        | `strength`          | `10, 15, 20` | `bicep-curl`          |
+| `implemented`     | Dumbbell Lateral Raises             | `ex-lateral-raise`    | `upper`        | Side Deltoids • Upper Traps         | `dumbbells`        | `strength`          | `10, 15, 20` | `lateral-raise`       |
+| `implemented`     | Alternating Front Raises            | `ex-front-raise`      | `upper`        | Front Deltoids • Upper Chest        | `dumbbells`        | `strength`          | `15, 20`     | `front-raise`         |
+| `implemented`     | Overhead Tricep Extensions          | `ex-tricep-extension` | `upper`        | Triceps • Core Stabilization        | `dumbbells`        | `strength`          | `10, 15, 20` | `tricep-extension`    |
+| `implemented`     | Dumbbell Squats                     | `ex-squat`            | `lower`        | Quadriceps • Glutes • Core          | `dumbbells`        | `strength`          | `10, 15, 20` | `squat`               |
+| `implemented`     | Slow-Tempo Dumbbell Squats          | `ex-tempo-squat`      | `lower`        | Quads • Glutes • Time-Under-Tension | `dumbbells`        | `strength`          | `15, 20`     | `squat`               |
+| `implemented`     | Romanian Deadlifts (RDL)            | `ex-rdl`              | `lower`        | Hamstrings • Glutes • Lower Back    | `dumbbells`        | `strength`          | `10, 15, 20` | `rdl`                 |
+| `implemented`     | Dumbbell Reverse Lunges             | `ex-reverse-lunge`    | `lower`        | Quads • Glutes • Balance            | `dumbbells`        | `strength`          | `10, 15, 20` | `reverse-lunge`       |
+| `implemented`     | Dumbbell Glute Bridges              | `ex-glute-bridge`     | `lower, abs`   | Glutes • Hamstrings • Core          | `dumbbells, floor` | `strength, pilates` | `10, 15, 20` | `glute-bridge`        |
+| `implemented`     | Dumbbell Russian Twists             | `ex-russian-twist`    | `abs`          | Obliques • Core Rotation            | `dumbbells, floor` | `strength`          | `10, 15, 20` | `russian-twist`       |
+| `implemented`     | Weighted Dumbbell Crunches          | `ex-weighted-crunch`  | `abs`          | Upper Abs • Core Bracing            | `dumbbells, floor` | `strength`          | `15, 20`     | `crunch`              |
+| `not-implemented` | Dumbbell Hammer Curls               | `—`                   | `upper`        | Brachialis • Biceps • Forearms      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: hammer-curl`    |
+| `not-implemented` | Dumbbell Arnold Press               | `—`                   | `upper`        | Shoulders • Front/Side Delts        | `dumbbells`        | `strength`          | `15, 20`     | `new: arnold-press`   |
+| `not-implemented` | Dumbbell Push Press                 | `—`                   | `upper, lower` | Shoulders • Triceps • Leg Drive     | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-push-press`  |
+| `not-implemented` | Dumbbell Floor Chest Fly            | `—`                   | `upper`        | Chest • Anterior Delts              | `dumbbells, floor` | `strength`          | `15, 20`     | `new: floor-fly`      |
+| `not-implemented` | Dumbbell Floor Pullover             | `—`                   | `upper`        | Lats • Chest • Serratus             | `dumbbells, floor` | `strength`          | `15, 20`     | `new: db-pullover`    |
+| `not-implemented` | Dumbbell Rear Delt Fly (Bent-Over)  | `—`                   | `upper`        | Rear Delts • Upper Back             | `dumbbells`        | `strength`          | `10, 15, 20` | `new: rear-delt-fly`  |
+| `not-implemented` | Dumbbell Upright Rows               | `—`                   | `upper`        | Side Delts • Upper Traps            | `dumbbells`        | `strength`          | `10, 15, 20` | `new: upright-row`    |
+| `not-implemented` | Dumbbell Shrugs                     | `—`                   | `upper`        | Upper Traps • Neck Support          | `dumbbells`        | `strength`          | `15, 20`     | `new: db-shrug`       |
+| `implemented`     | Dumbbell Tricep Kickbacks           | `ex-tricep-kickback`  | `upper`        | Triceps • Rear Delts                | `dumbbells`        | `strength`          | `10, 15, 20` | `tricep-kickback`     |
+| `not-implemented` | Dumbbell Floor Skull Crushers       | `—`                   | `upper`        | Triceps (Long Head)                 | `dumbbells, floor` | `strength`          | `15, 20`     | `new: skull-crusher`  |
+| `not-implemented` | Single-Arm Dumbbell Row (Staggered) | `—`                   | `upper`        | Lats • Mid-Back • Core              | `dumbbells`        | `strength`          | `10, 15, 20` | `new: single-arm-row` |
+| `not-implemented` | Dumbbell Renegade Rows              | `—`                   | `upper, abs`   | Back • Core Anti-Rotation           | `dumbbells, floor` | `strength`          | `15, 20`     | `new: renegade-row`   |
+| `not-implemented` | Dumbbell Goblet Squats              | `—`                   | `lower`        | Quads • Glutes • Upright Core       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: goblet-squat`   |
+| `not-implemented` | Dumbbell Sumo Squats                | `—`                   | `lower`        | Inner Thighs • Glutes • Quads       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: sumo-squat`     |
+| `not-implemented` | Dumbbell Front Squats               | `—`                   | `lower`        | Quads • Core • Upper Back           | `dumbbells`        | `strength`          | `15, 20`     | `new: db-front-squat` |
+| `not-implemented` | Dumbbell Forward Lunges             | `—`                   | `lower`        | Quads • Glutes • Deceleration       | `dumbbells`        | `strength`          | `10, 15, 20` | `new: forward-lunge`  |
+| `not-implemented` | Dumbbell Side Lunges                | `—`                   | `lower`        | Adductors • Glutes • Quads          | `dumbbells`        | `strength`          | `15, 20`     | `new: side-lunge`     |
+| `not-implemented` | Dumbbell Split Squats               | `—`                   | `lower`        | Quads • Glutes • Hip Stability      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: split-squat`    |
+| `not-implemented` | Single-Leg Dumbbell RDL             | `—`                   | `lower`        | Hamstrings • Glutes • Balance       | `dumbbells`        | `strength`          | `15, 20`     | `new: single-leg-rdl` |
+| `not-implemented` | Dumbbell Calf Raises                | `—`                   | `lower`        | Calves • Ankle Stability            | `dumbbells`        | `strength`          | `15, 20`     | `new: calf-raise`     |
+| `not-implemented` | Dumbbell Thrusters                  | `—`                   | `lower, upper` | Quads • Glutes • Shoulders          | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-thruster`    |
+| `not-implemented` | Dumbbell Woodchoppers               | `—`                   | `abs, upper`   | Obliques • Rotational Core          | `dumbbells`        | `strength`          | `15, 20`     | `new: woodchopper`    |
 
 ---
 

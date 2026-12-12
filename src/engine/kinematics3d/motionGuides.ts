@@ -25,6 +25,7 @@ const MOTION_GUIDE_JOINTS: Record<AnimationId, readonly MotionGuideJoint[]> = {
   'lateral-raise': ['leftHand', 'rightHand'],
   'front-raise': ['leftHand', 'rightHand'],
   'tricep-extension': ['midHand'],
+  'tricep-kickback': ['leftHand', 'rightHand'],
   squat: ['pelvis'],
   rdl: ['leftHand', 'rightHand'],
   'reverse-lunge': ['pelvis', 'leftAnkle'],
