@@ -31,6 +31,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
   'front-raise': 'feet-planted',
   'tricep-extension': 'feet-planted',
   squat: 'feet-planted',
+  woodchopper: 'feet-planted',
   rdl: 'feet-planted',
   'reverse-lunge': 'feet-planted',
   'band-pull-apart': 'feet-planted',

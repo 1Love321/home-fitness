@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  woodchopper: {
+    cues: [
+      'Load Dumbbell Outside Lower Hip',
+      'Sweep Diagonally Across Core',
+      'Rotate Tall Past Opposite Shoulder',
+      'Control Down & Switch Halfway',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
