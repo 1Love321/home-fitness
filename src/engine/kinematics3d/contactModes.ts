@@ -62,6 +62,7 @@ export const ANIMATION_CONTACT_MODES: Record<AnimationId, ContactMode> = {
 
   // Supine on mat or foam roller
   'floor-press': 'supine-back',
+  'db-pullover': 'supine-back',
   'glute-bridge': 'supine-back',
   crunch: 'supine-back',
   'leg-raise': 'supine-back',

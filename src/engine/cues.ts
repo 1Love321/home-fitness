@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'db-pullover': {
+    cues: [
+      'Hold Dumbbell Over Chest',
+      'Brace Ribs & Reach Overhead',
+      'Feel Full Lat Stretch',
+      'Pull Smoothly Back Over Chest',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
