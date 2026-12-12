@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'upright-row': {
+    cues: [
+      'Hold Close to Thighs',
+      'Lead With High Wide Elbows',
+      'Pause at Upper Chest',
+      'Lower Smoothly Under Control',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
