@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'db-thruster': {
+    cues: [
+      'Squat Deep in Front Rack',
+      'Drive Explosively Through Legs',
+      'Press Straight Overhead',
+      'Lower Smoothly Into Next Squat',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {

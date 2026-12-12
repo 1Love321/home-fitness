@@ -7,6 +7,7 @@ import { ANIMATION_IDS, type AnimationId } from '../../domain/schema';
 import { getAnimationCues } from '../cues';
 import { getCueIndex, getSmoothCycle } from '../math';
 import { buildMotionGuidePaths3D } from './motionGuides';
+import { DUMBBELL_LOWER_3D_ANIMATIONS } from './posesDumbbellsLower';
 import { FLOOR_CORE_3D_ANIMATIONS } from './posesFloorCore';
 import { EXPANDED_MOBILITY_3D_ANIMATIONS } from './posesMobilityExpanded';
 import { PILATES_MOBILITY_3D_ANIMATIONS } from './posesPilatesMobility';
@@ -80,6 +81,7 @@ export {
 
 export const ANIMATION_3D_REGISTRY: Record<AnimationId, Animation3DDefinition> = {
   ...UPPER_LOWER_3D_ANIMATIONS,
+  ...DUMBBELL_LOWER_3D_ANIMATIONS,
   ...FLOOR_CORE_3D_ANIMATIONS,
   ...PROPS_3D_ANIMATIONS,
   ...PILATES_MOBILITY_3D_ANIMATIONS,
