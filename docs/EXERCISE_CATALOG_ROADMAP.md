@@ -21,13 +21,13 @@ A structured, machine-readable master database of **Freeletics-style single exer
 
 | Category                                 | Implemented | Not Implemented |   Total |
 | ---------------------------------------- | ----------: | --------------: | ------: |
-| **Dumbbells**                            |          14 |              22 |      36 |
+| **Dumbbells**                            |          15 |              21 |      36 |
 | **Bodyweight & Floor / Mat**             |          10 |              33 |      43 |
 | **Elastic / Resistance Bands**           |           5 |              13 |      18 |
 | **Wall**                                 |           3 |               5 |       8 |
 | **Foam Roller**                          |           5 |               5 |      10 |
 | **Pilates & Mobility (Built-In Extras)** |          14 |               0 |      14 |
-| **Total**                                |      **51** |          **78** | **129** |
+| **Total**                                |      **52** |          **77** | **129** |
 
 ---
 
@@ -50,7 +50,7 @@ A structured, machine-readable master database of **Freeletics-style single exer
 | `implemented`     | Dumbbell Russian Twists             | `ex-russian-twist`    | `abs`          | Obliques • Core Rotation            | `dumbbells, floor` | `strength`          | `10, 15, 20` | `russian-twist`        |
 | `implemented`     | Weighted Dumbbell Crunches          | `ex-weighted-crunch`  | `abs`          | Upper Abs • Core Bracing            | `dumbbells, floor` | `strength`          | `15, 20`     | `crunch`               |
 | `not-implemented` | Dumbbell Hammer Curls               | `—`                   | `upper`        | Brachialis • Biceps • Forearms      | `dumbbells`        | `strength`          | `10, 15, 20` | `new: hammer-curl`     |
-| `not-implemented` | Dumbbell Arnold Press               | `—`                   | `upper`        | Shoulders • Front/Side Delts        | `dumbbells`        | `strength`          | `15, 20`     | `new: arnold-press`    |
+| `implemented`     | Dumbbell Arnold Press               | `ex-arnold-press`     | `upper`        | Shoulders • Front/Side Delts        | `dumbbells`        | `strength`          | `15, 20`     | `arnold-press`         |
 | `not-implemented` | Dumbbell Push Press                 | `—`                   | `upper, lower` | Shoulders • Triceps • Leg Drive     | `dumbbells`        | `strength`          | `10, 15, 20` | `new: db-push-press`   |
 | `not-implemented` | Dumbbell Floor Chest Fly            | `—`                   | `upper`        | Chest • Anterior Delts              | `dumbbells, floor` | `strength`          | `15, 20`     | `new: floor-fly`       |
 | `not-implemented` | Dumbbell Floor Pullover             | `—`                   | `upper`        | Lats • Chest • Serratus             | `dumbbells, floor` | `strength`          | `15, 20`     | `new: db-pullover`     |

@@ -232,6 +232,14 @@ export const ANIMATION_CUES: Record<AnimationId, AnimationCueMetadata> = {
       'Inhale Flow',
     ],
   },
+  'arnold-press': {
+    cues: [
+      'Start Palms In at Chest',
+      'Open Elbows & Rotate Forward',
+      'Press Tall Overhead',
+      'Rotate Back Under Control',
+    ],
+  },
 };
 
 export function getAnimationCues(type: AnimationId): readonly [string, string, string, string] {
